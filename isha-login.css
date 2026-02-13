@@ -1,0 +1,134 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f6f2e8;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.logo {
+    width: 90px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.previous-login {
+    background: #3f4a59;
+    color: #fff;
+    padding: 15px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.previous-login small {
+    opacity: 0.8;
+}
+
+.icon {
+    background: #c26b3f;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.input-field {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.continue-btn {
+    width: 100%;
+    background: #d14a1f;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.continue-btn:hover {
+    background: #b53f1a;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.divider span {
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+
+.divider p {
+    margin: 0 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+.social-btn {
+    width: 100%;
+    background: white;
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.social-btn:hover {
+    background: #f0f0f0;
+}
+
+.terms {
+    font-size: 12px;
+    color: #555;
+    margin-top: 15px;
+}
+
+.terms a {
+    color: #d14a1f;
+    text-decoration: none;
+}
